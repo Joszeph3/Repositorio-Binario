@@ -29,13 +29,23 @@ public class Binary {
             String NBR = Integer.toBinaryString(numeroDD);
 
             System.out.println("----------------------------------------");
-            System.out.println("O número"+ numeroDD +"em Binário é:"+NBR);
+            System.out.println("O número "+ numeroDD +" em Binário é: "+ NBR);
             System.out.println("----------------------------------------");
         }
-        }else if (escolha == 2){
+        }else if (escolha == 2){{
             System.out.println("-----------------------------------");
             System.out.println("Digite o número BINÁRIO desejado!");
             System.out.println("-----------------------------------");
+
+            String numeroBD = sc.next();
+
+            int NDR = Integer.parseInt(numeroBD, 2);
+
+            System.out.println("----------------------------------------");
+            System.out.println("O número " + numeroBD +" em Decimal é: " + NDR);
+            System.out.println("----------------------------------------");
+
+        }
         }else {
             System.out.println("-----------------------------");
             System.out.println("OPÇÃO INVALIDA!");
