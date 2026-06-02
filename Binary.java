@@ -6,7 +6,7 @@ public class Binary {
         Scanner sc = new Scanner(System.in);
 
         int escolha = 0;
-
+            
         while (escolha != 1 && escolha != 2){
             
         System.out.println("-------------------------------------------");
@@ -24,12 +24,17 @@ public class Binary {
             System.out.println("Digite o número DECIMAL desejado!");
             System.out.println("-----------------------------------");
 
-            int numeroDD = sc.nextInt();
-            
-            String NBR = Integer.toBinaryString(numeroDD);
+            int decimau = sc.nextInt();
+            String binariu = "";
 
+            while (decimau > 0) {
+                
+                binariu = (decimau % 2) + binariu;
+                decimau = decimau / 2;
+            }
+         
             System.out.println("----------------------------------------");
-            System.out.println("O número "+ numeroDD +" em Binário é: "+ NBR);
+            System.out.println("O número "+ decimau +" em Binário é: "+ binariu);
             System.out.println("----------------------------------------");
         }
         }else if (escolha == 2){{
@@ -62,4 +67,5 @@ public class Binary {
     
     }
     }
+    
 }
