@@ -8,11 +8,14 @@ public class Binary {
         int escolha = 0;
             
         while (escolha != 1 && escolha != 2){
+            while (escolha != 3) {
+                
             
         System.out.println("-------------------------------------------");
         System.out.println("DIGITE O NÚMERO PARA ESCOLHER UMA OPÇÃO:");
         System.out.println("1 = Transformar de Decimal para binário");
         System.out.println("2 = Transformar de Binário para decimal");
+        System.out.println("3 = Fechar programa");
         System.out.println("-------------------------------------------");
 
         if (sc.hasNextInt()){
@@ -51,6 +54,11 @@ public class Binary {
             System.out.println("----------------------------------------");
 
         }
+        }else if (escolha == 3){{
+            System.out.println("-----------------------------------");
+            System.out.println("Obrigado por utilizar o programa!");
+            System.out.println("-----------------------------------");
+        }
         }else {
             System.out.println("-----------------------------");
             System.out.println("OPÇÃO INVALIDA!");
@@ -67,5 +75,5 @@ public class Binary {
     
     }
     }
-    
+    }
 }
