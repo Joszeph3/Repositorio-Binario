@@ -11,8 +11,8 @@ public class Binary {
     
         System.out.println("-------------------------------------------");
         System.out.println("DIGITE O NÚMERO PARA ESCOLHER UMA OPÇÃO:");
-        System.out.println("1 = Transformar de Decimal para binário");
-        System.out.println("2 = Transformar de Binário para decimal");
+        System.out.println("1 = Transformar de Sistema Decimal para Sistema Binário");
+        System.out.println("2 = Transformar de Sistema Binário para Sistema Decimal");
         System.out.println("3 = Fechar programa");
         System.out.println("-------------------------------------------");
 
@@ -25,9 +25,9 @@ public class Binary {
 
         while (!veritico) {
             
-            System.out.println("-----------------------------------");
-            System.out.println("Digite o número DECIMAL desejado!");
-            System.out.println("-----------------------------------");
+            System.out.println("----------------------------------------------");
+            System.out.println("Digite o número do SISTEMA DECIMAL desejado!");
+            System.out.println("----------------------------------------------");
 
             if(sc.hasNextInt()){
 
@@ -43,15 +43,15 @@ public class Binary {
                 decimau = decimau / 2;
             }
          
-            System.out.println("----------------------------------------");
+            System.out.println("----------------------------------------------");
             System.out.println("O número "+ original +" em Binário é: "+ binariu);
-            System.out.println("----------------------------------------");
+            System.out.println("----------------------------------------------");
 
         }else {
             System.out.println("--------------------------------------------------");
             System.out.println("O SISTEMA FALHOU POIS VOCÊ DIGITOU UM CARACTERE.");
             System.out.println("DICA: Digite apenas Números!");
-            System.out.println("REINICIANDO O SISTEMA...");
+            System.out.println("(RETORNANDO..)");
 
             sc.next();
              }
@@ -83,13 +83,13 @@ public class Binary {
             }else {
                 System.out.println("--------------------------------------------");
                 System.out.println("DIGITE APENAS NÚMEROS BINÁRIOS (0 e 1)!");
-                System.out.println("--------------------------------------------");
+                System.out.println("(RETORNANDO...)");
             }
          }else {
             System.out.println("--------------------------------------------------");
             System.out.println("O SISTEMA FALHOU POIS VOCÊ DIGITOU UM CARACTERE.");
             System.out.println("DICA: Digite apenas Números!");
-            System.out.println("REINICIANDO O SISTEMA...");
+            System.out.println("(RETORNANDO...)");
 
             sc.next();
          }
@@ -103,15 +103,15 @@ public class Binary {
         }else {
             System.out.println("-----------------------------");
             System.out.println("OPÇÃO INVALIDA!");
-            System.out.println("ecolha novamente.");
+            System.out.println("DICA: Digite APENAS os números que");
+            System.out.println("correspondam as opções disponiveis!");
         }
         
     }else {
         System.out.println("--------------------------------------------------");
-            System.out.println("O SISTEMA FALHOU POIS VOCÊ DIGITOU UM CARACTERE.");
-            System.out.println("DICA: Digite apenas Números!");
-            System.out.println("REINICIANDO O SISTEMA...");
-
+            System.out.println("FALHA! VOCÊ DIGITOU UM CARACTERE NÃO PERMITIDO!");
+            System.out.println("DICA: Digite apenas NÚMEROS INTEIROS");
+            
             sc.next();
     }
     
