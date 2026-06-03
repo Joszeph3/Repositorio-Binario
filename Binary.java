@@ -25,6 +25,8 @@ public class Binary {
             System.out.println("Digite o número DECIMAL desejado!");
             System.out.println("-----------------------------------");
 
+            if(sc.hasNextInt()){
+
             int decimau = sc.nextInt();
             int original = decimau;
             String binariu = "";
@@ -38,12 +40,23 @@ public class Binary {
             System.out.println("----------------------------------------");
             System.out.println("O número "+ original +" em Binário é: "+ binariu);
             System.out.println("----------------------------------------");
+
+        }else {
+            System.out.println("--------------------------------------------------");
+            System.out.println("O SISTEMA FALHOU POIS VOCÊ DIGITOU UM CARACTERE.");
+            System.out.println("DICA: Digite apenas Números!");
+            System.out.println("REINICIANDO O SISTEMA...");
+
+            sc.next();
+           }
         }
         }else if (escolha == 2){{
             System.out.println("-----------------------------------");
             System.out.println("Digite o número BINÁRIO desejado!");
             System.out.println("-----------------------------------");
 
+            if (sc.hasNextInt()){
+                
             String numeroBD = sc.next();
 
             int NDR = Integer.parseInt(numeroBD, 2);
@@ -52,6 +65,14 @@ public class Binary {
             System.out.println("O número " + numeroBD +" em Decimal é: " + NDR);
             System.out.println("----------------------------------------");
 
+         }else {
+            System.out.println("--------------------------------------------------");
+            System.out.println("O SISTEMA FALHOU POIS VOCÊ DIGITOU UM CARACTERE.");
+            System.out.println("DICA: Digite apenas Números!");
+            System.out.println("REINICIANDO O SISTEMA...");
+
+            sc.next();
+         }
         }
         }else if (escolha == 3){{
             System.out.println("-----------------------------------");
@@ -65,9 +86,10 @@ public class Binary {
         }
         
     }else {
-        System.out.println("-----------------------------");
-            System.out.println("DIGITE APENAS NÚMEROS!");
-            System.out.println("ecolha novamente.");
+        System.out.println("--------------------------------------------------");
+            System.out.println("O SISTEMA FALHOU POIS VOCÊ DIGITOU UM CARACTERE.");
+            System.out.println("DICA: Digite apenas Números! nn");
+            System.out.println("REINICIANDO O SISTEMA...");
 
             sc.next();
     }
