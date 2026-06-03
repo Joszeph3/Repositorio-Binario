@@ -7,10 +7,8 @@ public class Binary {
 
         int escolha = 0;
             
-        while (escolha != 1 && escolha != 2){
-            while (escolha != 3) {
-                
-            
+        while (escolha != 3){
+    
         System.out.println("-------------------------------------------");
         System.out.println("DIGITE O NÚMERO PARA ESCOLHER UMA OPÇÃO:");
         System.out.println("1 = Transformar de Decimal para binário");
@@ -28,6 +26,7 @@ public class Binary {
             System.out.println("-----------------------------------");
 
             int decimau = sc.nextInt();
+            int original = decimau;
             String binariu = "";
 
             while (decimau > 0) {
@@ -37,7 +36,7 @@ public class Binary {
             }
          
             System.out.println("----------------------------------------");
-            System.out.println("O número "+ decimau +" em Binário é: "+ binariu);
+            System.out.println("O número "+ original +" em Binário é: "+ binariu);
             System.out.println("----------------------------------------");
         }
         }else if (escolha == 2){{
@@ -76,4 +75,4 @@ public class Binary {
     }
     }
     }
-}
+
