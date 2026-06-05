@@ -7,13 +7,19 @@ public class Binary {
 
         int escolha = 0;
             
-        while (escolha != 3){
+        while (escolha != 7){
     
         System.out.println("-------------------------------------------");
+        System.out.println("CONVERSOR DE SISTEMA DECIMAL/BINÁRIO");
+        System.out.println("");
         System.out.println("DIGITE O NÚMERO PARA ESCOLHER UMA OPÇÃO:");
         System.out.println("1 = Transformar de Sistema Decimal para Sistema Binário");
         System.out.println("2 = Transformar de Sistema Binário para Sistema Decimal");
-        System.out.println("3 = Fechar programa");
+        System.out.println("3 = Transformar de Sistema Hexadecimal para Sistema Decimal");
+        System.out.println("4 = Transformar de Sistema Decimal para Sistema Hexadecimal");
+        System.out.println("5 = Transformar de Sistema Hexadecimal para Sistema Binário");
+        System.out.println("6 = Transformar de Sistema Binário para Sistema Hexadecimal");
+        System.out.println("7 = Fechar programa");
         System.out.println("-------------------------------------------");
 
         if (sc.hasNextInt()){
@@ -85,7 +91,7 @@ public class Binary {
                 System.out.println("DIGITE APENAS NÚMEROS BINÁRIOS (0 e 1)!");
                 System.out.println("(RETORNANDO...)");
             }
-         }else {
+         }else { // if (sc.hasNextInt()){
             System.out.println("--------------------------------------------------");
             System.out.println("O SISTEMA FALHOU POIS VOCÊ DIGITOU UM CARACTERE.");
             System.out.println("DICA: Digite apenas Números!");
@@ -95,7 +101,7 @@ public class Binary {
          }
          }
         }
-        }else if (escolha == 3){{
+        }else if (escolha == 7){{
             System.out.println("-----------------------------------");
             System.out.println("Obrigado por utilizar o programa!");
             System.out.println("-----------------------------------");
